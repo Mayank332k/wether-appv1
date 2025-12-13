@@ -47,11 +47,6 @@ The app fetches real-time weather data using the **Open-Meteo API** and presents
 
 ---
 
-## 📷 Screenshot
-_Add a screenshot of the app here for better presentation._
-
----
-
 ## 👤 Author
 **Mayank Singh**  
 CS Student | Web Developer  
